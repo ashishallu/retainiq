@@ -6,7 +6,6 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.32+-FF4B4B?logo=streamlit)](https://streamlit.io/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-2.0+-orange)](https://xgboost.readthedocs.io/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-F7931E?logo=scikitlearn)](https://scikit-learn.org/)
-[![Anthropic](https://img.shields.io/badge/Claude%20API-Anthropic-6B46C1)](https://www.anthropic.com/)
 [![MLflow](https://img.shields.io/badge/MLflow-2.10+-0194E2)](https://mlflow.org/)
 
 ---
